@@ -1,0 +1,61 @@
+emp_id,name,department,shift,date_joined,monthly_wage
+E001,Arun Nair,Operations,B,2019-04-13,19500
+E002,Anjali Menon,Operations,C,2021-09-30,22000
+E003,Rahul Pillai,Operations,A,2020-07-25,21500
+E004,Sneha Varghese,Operations,B,2026-08-03,19500
+E005,Vishnu Prasad,Operations,C,2025-08-15,19000
+E006,Divya Krishnan,Operations,A,2019-05-11,24500
+E007,Jithin Thomas,Operations,B,2020-01-19,18000
+E008,Meera Suresh,Operations,C,2021-08-10,21000
+E009,Sreejith Kumar,Operations,A,2025-10-01,26000
+E010,Anjana Raj,Operations,B,2025-04-17,18000
+E011,Nithin Balakrishnan,Operations,C,2026-04-15,21000
+E012,Reshma Joseph,Operations,A,2021-06-21,24500
+E013,Anoop Chandran,Operations,B,2025-08-10,25000
+E014,Lakshmi Devi,Operations,C,2019-01-27,22000
+E015,Sandeep Kartha,Operations,A,2023-09-28,20500
+E016,Pooja Nair,Operations,B,2022-02-12,23000
+E017,Manu Gopal,Operations,C,2021-05-31,20000
+E018,Deepa Ramesh,Operations,A,2020-02-23,23000
+E019,Akhil Mohan,Operations,B,2023-04-06,19000
+E020,Saranya Pillai,Operations,C,2023-01-10,19500
+E021,Renjith Vijayan,Operations,A,2025-10-08,23500
+E022,Kavya Suresh,Operations,B,2019-06-27,22000
+E023,Vinod Kumar,Warehouse,C,2024-02-25,21500
+E024,Aswathy Menon,Warehouse,A,2020-05-26,20000
+E025,Praveen Raj,Warehouse,B,2019-11-19,19000
+E026,Nimisha Thomas,Warehouse,C,2022-04-15,20000
+E027,Sujith Varma,Warehouse,A,2025-12-08,21000
+E028,Bindu George,Warehouse,B,2025-06-22,18500
+E029,Ratheesh Kumar,Warehouse,C,2019-10-12,17500
+E030,Anjali Nambiar,Warehouse,A,2026-06-01,16000
+E031,Shyam Sundar,Warehouse,B,2022-03-31,17500
+E032,Neethu Joseph,Warehouse,C,2021-08-11,16500
+E033,Ranjith Ravi,Warehouse,A,2023-04-06,16500
+E034,Gayathri Menon,Warehouse,B,2024-02-01,18000
+E035,Sreekanth Nair,Warehouse,C,2023-02-03,21000
+E036,Aparna Raj,Warehouse,A,2023-02-25,17000
+E037,Blesson Mathew,Warehouse,B,2021-05-08,18500
+E038,Silpa Thomas,Warehouse,C,2021-12-29,21000
+E039,Arjun Menon,Warehouse,A,2026-04-08,21500
+E040,Sreelakshmi Nair,Warehouse,B,2025-10-31,16500
+E041,Nikhil Joseph,Customer Support,C,2020-12-01,22000
+E042,Chithra Nair,Customer Support,A,2021-09-29,21000
+E043,Anand Vijay,Customer Support,B,2024-03-08,18000
+E044,Sreeja Pillai,Customer Support,C,2022-01-10,20000
+E045,Jijo Kurian,Customer Support,A,2026-03-06,24000
+E046,Varsha Nair,Customer Support,B,2025-03-31,22500
+E047,Manoj Thomas,Customer Support,C,2022-08-21,18500
+E048,Dhanya Suresh,Customer Support,A,2019-08-18,23500
+E049,Rakesh Nair,Customer Support,B,2019-05-12,18500
+E050,Nandini Pillai,Customer Support,C,2022-07-16,23000
+E051,Sabin Chacko,Customer Support,A,2022-01-01,20000
+E052,Rekha Menon,Customer Support,B,2021-05-14,17500
+E053,Vijay Anandan,Admin,C,2022-07-12,29000
+E054,Anu Lakshmi,Admin,A,2026-05-08,23000
+E055,Shinas Muhammed,Admin,B,2023-06-09,27500
+E056,Fathima Rasheed,Admin,C,2024-02-23,30000
+E057,Jins Thomas,Admin,A,2021-12-20,22000
+E058,Sona George,Admin,B,2021-10-07,22000
+E059,Tinto Varghese,Admin,C,2025-01-16,28500
+E060,Arya Nair,Admin,A,2025-07-22,24000
