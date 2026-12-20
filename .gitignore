@@ -1,0 +1,12 @@
+# Office temp files
+~$*
+*.tmp
+.~lock.*
+
+# SQLite database built from the CSV extracts
+*.db
+*.db-journal
+
+# OS files
+.DS_Store
+Thumbs.db
